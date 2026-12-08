@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prince Michael Conol — Web Developer &amp; Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --accent: #6366f1;
+      --accent-dark: #4f46e5;
+      --border: #e5e7eb;
+      --soft: #eef2ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 45%, #f3e8ff 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: -0.02em;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+      margin-left: 18px;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--accent); }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      box-shadow: 0 12px 30px rgba(17, 24, 39, 0.05);
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--soft);
+      color: var(--accent-dark);
+      font-weight: 600;
+      font-size: 0.8rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 700px;
+      margin: 0 0 22px;
+    }
+    .btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    .btn.sm {
+      padding: 7px 12px;
+      font-size: 0.85rem;
+    }
+    .btn.alt {
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn.alt:hover { border-color: var(--accent); color: var(--accent); }
+    h2 {
+      font-size: 1.35rem;
+      margin: 34px 0 14px;
+      letter-spacing: -0.02em;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 6px 18px rgba(17, 24, 39, 0.03);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+    }
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .card ul {
+      margin: 8px 0 0;
+      padding-left: 18px;
+    }
+    .meta {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent-dark);
+      margin-bottom: 6px;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: #f3f4f6;
+      color: #374151;
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+    .timeline {
+      display: grid;
+      gap: 12px;
+    }
+    .step {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .num {
+      min-width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--soft);
+      color: var(--accent-dark);
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      font-size: 0.85rem;
+      margin-top: 2px;
+    }
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Prince Michael Conol</div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#shelfwise-details">ShelfWise</a>
+        <a href="#rollout">6-Month Pilot</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="badge">Web Developer &amp; Builder · Cabuyao City, Laguna</span>
+      <h1>Building practical web apps, organization hubs, and cloud-synced tools.</h1>
+      <p class="lead">
+        Hi, I’m <strong>Prince Michael Conol</strong>. I build web applications and organization platforms—from dual-mode inventory and library management in <strong>ShelfWise</strong> to community and media hubs for the Computer Hardware Interfacing and Programming Society (CHIPS).
+      </p>
+      <div class="btns">
+        <a class="btn" href="https://princeconol.github.io/shelfwise/" target="_blank" rel="noopener">Launch ShelfWise Live ↗</a>
+        <a class="btn alt" href="https://github.com/PrinceConol" target="_blank" rel="noopener">GitHub (@PrinceConol)</a>
+        <a class="btn alt" href="#contact">Get in Touch</a>
+      </div>
+    </section>
+
+    <h2 id="projects">Public Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <div class="meta">Featured · Cloud-Synced Web App</div>
+          <h3>shelfwise</h3>
+          <p>
+            Dual-mode management system for <strong>Libraries</strong> (books, members, borrowing/returns, overdue fines) and <strong>Small Businesses</strong> (products, stock-in, sales, low-stock alerts, profit) with Google Sign-In and Firestore sync.
+          </p>
+          <div class="tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">Firebase Auth &amp; Firestore</span>
+            <span class="tag">HTML / CSS</span>
+            <span class="tag">CSV &amp; JSON Backup</span>
+          </div>
+        </div>
+        <div class="btns" style="margin-top:18px">
+          <a class="btn sm" href="https://princeconol.github.io/shelfwise/" target="_blank" rel="noopener">Live Demo ↗</a>
+          <a class="btn sm alt" href="https://github.com/PrinceConol/shelfwise" target="_blank" rel="noopener">Repository</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="meta">Organization Hub · CHIPS Media Team</div>
+          <h3>ChipsMediaHub</h3>
+          <p>
+            Media team hub built for the Computer Hardware Interfacing and Programming Society (CHIPS) to track creative deliverables including posters, videos, photos, and captions.
+          </p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">Content Workflow</span>
+            <span class="tag">Team Hub</span>
+          </div>
+        </div>
+        <div class="btns" style="margin-top:18px">
+          <a class="btn sm" href="https://princeconol.github.io/ChipsMediaHub/" target="_blank" rel="noopener">Live Demo ↗</a>
+          <a class="btn sm alt" href="https://github.com/PrinceConol/ChipsMediaHub" target="_blank" rel="noopener">Repository</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="meta">Official Website · CHIPS</div>
+          <h3>chips-website</h3>
+          <p>
+            Official website for the Computer Hardware Interfacing and Programming Society (CHIPS), presenting organization information, activities, and member resources on the web.
+          </p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">Web Design</span>
+            <span class="tag">Organization Site</span>
+          </div>
+        </div>
+        <div class="btns" style="margin-top:18px">
+          <a class="btn sm" href="https://princeconol.github.io/chips-website/" target="_blank" rel="noopener">Live Demo ↗</a>
+          <a class="btn sm alt" href="https://github.com/PrinceConol/chips-website" target="_blank" rel="noopener">Repository</a>
+        </div>
+      </article>
+    </div>
+
+    <h2 id="shelfwise-details">ShelfWise Architecture &amp; Capabilities</h2>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <h3>📚 Library &amp; 🏪 Business Modes</h3>
+          <p>
+            Switch between Library and Small Business modes from a single app while keeping data separated by mode, complete with search, overdue fine calculation, stock adjustments, and one-click transaction undo.
+          </p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>☁️ Auth, Sync &amp; Security Rules</h3>
+          <p>
+            Configured Firebase Google Sign-In, authorized GitHub Pages domain access, per-user Firestore rules (<code>users/{uid}</code>), 600ms debounced cloud writes, and <code>localStorage</code> state persistence.
+          </p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>📦 Backup &amp; Export Tools</h3>
+          <p>
+            Built-in JSON backup export/import and CSV item export so users can keep portable copies of their catalog, inventory, and pricing data anytime.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="rollout">ShelfWise Rollout: 6-Month Free Testing Phase</h2>
+    <div class="timeline">
+      <div class="step">
+        <div class="num">1</div>
+        <div>
+          <strong>Live &amp; Verified</strong><br />
+          <span style="color:var(--muted);font-size:0.94rem">ShelfWise is live on GitHub Pages with Google Sign-In and Firestore cloud sync verified across sessions.</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div>
+          <strong>Free 6-Month Pilot for Libraries &amp; Small Businesses</strong><br />
+          <span style="color:var(--muted);font-size:0.94rem">Open to local libraries, school reading centers, and small businesses for 6 months at no cost—with optional area-specific exclusivity limited strictly to the 6-month testing window (no industry-wide exclusivity).</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div>
+          <strong>Post-Pilot Google Form &amp; Future Contracts</strong><br />
+          <span style="color:var(--muted);font-size:0.94rem">Testers share feedback and feature suggestions via a Google Form after the 6-month test, followed by discussions on formal usage contracts once the app is further polished.</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="contact">Contact</h2>
+    <div class="card">
+      <div>
+        <p style="margin-top:0">
+          Want to test <strong>ShelfWise</strong> free for 6 months, or reach out about any of my projects?
+        </p>
+        <div class="btns">
+          <a class="btn" href="mailto:princemichaelconol@gmail.com?subject=ShelfWise%20%2F%20Portfolio%20Inquiry">Email: princemichaelconol@gmail.com</a>
+          <a class="btn alt" href="https://github.com/PrinceConol" target="_blank" rel="noopener">GitHub: @PrinceConol</a>
+          <a class="btn alt" href="https://princeconol.github.io/shelfwise/" target="_blank" rel="noopener">Launch ShelfWise</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <span>© 2026 Prince Michael Conol</span>
+      <span>Hosted on GitHub Pages</span>
+    </footer>
+  </div>
+</body>
+</html>
