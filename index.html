@@ -114,7 +114,7 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 16px;
     }
     .card {
@@ -204,16 +204,16 @@
       <nav>
         <a href="#projects">Projects</a>
         <a href="#shelfwise-details">ShelfWise</a>
-        <a href="#rollout">6-Month Pilot</a>
+        <a href="#rollout">Beta Testing</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
 
     <section class="hero">
       <span class="badge">Junior Full-Stack Developer · Bacoor City, Cavite</span>
-      <h1>Building practical web apps, organization hubs, and cloud-synced tools.</h1>
+      <h1>Building practical web apps and cloud-synced tools.</h1>
       <p class="lead">
-        Hi, I’m <strong>Prince Michael Conol</strong>. Based in <strong>Bacoor, Cavite</strong>, I build web applications and organization platforms—from dual-mode inventory and library management in <strong>ShelfWise</strong> to community, campus, and media hubs.
+        Hi, I’m <strong>Prince Michael Conol</strong>, a BSIT student at the National College of Science and Technology based in <strong>Bacoor, Cavite</strong>. I build browser-based web applications—from cloud-synced record-keeping in <strong>ShelfWise</strong> to a browser campus assistant in <strong>Denise</strong>.
       </p>
       <div class="btns">
         <a class="btn" href="https://princeconol.github.io/shelfwise/" target="_blank" rel="noopener">Launch ShelfWise Live ↗</a>
@@ -226,13 +226,17 @@
     <div class="grid">
       <article class="card">
         <div>
-          <div class="meta">Featured · Cloud-Synced Web App</div>
+          <div class="meta">Featured · Cloud-Synced Record-Keeping System</div>
           <h3>shelfwise</h3>
           <p>
-            Dual-mode management system for <strong>Libraries</strong> (books, members, borrowing/returns, overdue fines) and <strong>Small Businesses</strong> (products, stock-in, sales, low-stock alerts, profit) with Google Sign-In and Firestore sync.
+            Web-based record-keeping system replacing paper logbooks and scattered spreadsheets for <strong>Libraries</strong> and <strong>Small Businesses</strong>—no installation required, running on any phone, tablet, or computer.
           </p>
+          <ul>
+            <li><strong>Permanent Account Separation:</strong> Separate Firestore collections (<code>libraries</code> and <code>businesses</code>) protected by type-specific security rules.</li>
+            <li><strong>Built-In Essentials:</strong> Email/password sign-in, cross-device sync, local fallback mode, JSON backup export/import, CSV export, changeable currency (<code>₱</code> default), and automatic light/dark mode.</li>
+          </ul>
           <div class="tags">
-            <span class="tag">JavaScript</span>
+            <span class="tag">Vanilla JavaScript</span>
             <span class="tag">Firebase Auth &amp; Firestore</span>
             <span class="tag">HTML / CSS</span>
             <span class="tag">CSV &amp; JSON Backup</span>
@@ -246,52 +250,19 @@
 
       <article class="card">
         <div>
-          <div class="meta">Organization Hub · CHIPS Media Team</div>
-          <h3>ChipsMediaHub</h3>
-          <p>
-            Media team hub built for the Computer Hardware Interfacing and Programming Society (CHIPS) to track creative deliverables including posters, videos, photos, and captions.
-          </p>
-          <div class="tags">
-            <span class="tag">HTML</span>
-            <span class="tag">Content Workflow</span>
-            <span class="tag">Team Hub</span>
-          </div>
-        </div>
-        <div class="btns" style="margin-top:18px">
-          <a class="btn sm" href="https://princeconol.github.io/ChipsMediaHub/" target="_blank" rel="noopener">Live Demo ↗</a>
-          <a class="btn sm alt" href="https://github.com/PrinceConol/ChipsMediaHub" target="_blank" rel="noopener">Repository</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="meta">Official Website · CHIPS</div>
-          <h3>chips-website</h3>
-          <p>
-            Official website for the Computer Hardware Interfacing and Programming Society (CHIPS), presenting organization information, activities, and member resources on the web.
-          </p>
-          <div class="tags">
-            <span class="tag">HTML</span>
-            <span class="tag">Web Design</span>
-            <span class="tag">Organization Site</span>
-          </div>
-        </div>
-        <div class="btns" style="margin-top:18px">
-          <a class="btn sm" href="https://princeconol.github.io/chips-website/" target="_blank" rel="noopener">Live Demo ↗</a>
-          <a class="btn sm alt" href="https://github.com/PrinceConol/chips-website" target="_blank" rel="noopener">Repository</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="meta">Web Project · Live on GitHub Pages</div>
+          <div class="meta">Campus Assistant · From C++ CampusBuddy to Web</div>
           <h3>campus-denise</h3>
           <p>
-            Web application deployed on GitHub Pages, featuring a responsive browser interface and direct access from the public repository.
+            Minimalist browser campus assistant—originally started as a C++ console program (<strong>CampusBuddy</strong>) and rebuilt with HTML, CSS, JavaScript, and Firebase—featuring English/Taglish chat commands, math, taught facts, tasks &amp; reminders, class schedules, hand-drawn sketch map pins, and a live People chat room.
           </p>
+          <ul>
+            <li><strong>Tabs:</strong> Chat, Tasks (with open-page reminders), Schedule ("next class"), sketch Map pins, and People live chat with online presence.</li>
+            <li><strong>Cloud &amp; Auth:</strong> Email/Password &amp; Google sign-in, per-user Firestore subcollections (<code>tasks</code>, <code>reminders</code>, <code>schedule</code>, <code>places</code>, <code>facts</code>), shared <code>messages</code>, and <code>firestore.rules</code>.</li>
+          </ul>
           <div class="tags">
-            <span class="tag">HTML / CSS</span>
-            <span class="tag">JavaScript</span>
+            <span class="tag">HTML / CSS / JS</span>
+            <span class="tag">Firebase Auth &amp; Firestore</span>
+            <span class="tag">Firestore Rules</span>
             <span class="tag">GitHub Pages</span>
           </div>
         </div>
@@ -306,51 +277,51 @@
     <div class="grid">
       <div class="card">
         <div>
-          <h3>📚 Library &amp; 🏪 Business Modes</h3>
+          <h3>📚 Library Account</h3>
           <p>
-            Switch between Library and Small Business modes from a single app while keeping data separated by mode, complete with search, overdue fine calculation, stock adjustments, and one-click transaction undo.
+            Book catalog (title, author, ISBN, category, copy count), member records, borrow/return tracking with due dates, automatic overdue detection with configurable daily fine rates, and a dashboard tracking total titles, available copies, loans, overdue books, and fines collected.
           </p>
         </div>
       </div>
       <div class="card">
         <div>
-          <h3>☁️ Auth, Sync &amp; Security Rules</h3>
+          <h3>🏪 Small Business Account</h3>
           <p>
-            Configured Firebase Google Sign-In, authorized GitHub Pages domain access, per-user Firestore rules (<code>users/{uid}</code>), 600ms debounced cloud writes, and <code>localStorage</code> state persistence.
+            Product catalog (SKU, category, cost price, selling price, quantity), sales/stock-in/loss &amp; damage logging with one-click undo, customizable low-stock alerts, and a live dashboard for stock value, today's sales, total sales, and total profit.
           </p>
         </div>
       </div>
       <div class="card">
         <div>
-          <h3>📦 Backup &amp; Export Tools</h3>
+          <h3>🔒 Security, Privacy &amp; Roadmap</h3>
           <p>
-            Built-in JSON backup export/import and CSV item export so users can keep portable copies of their catalog, inventory, and pricing data anytime.
+            Per-owner Firestore security rules across <code>libraries</code> and <code>businesses</code> collections, Data Privacy Act of 2012 guidance, and a roadmap covering staff/admin roles, installable PWA offline support, printable reports, and barcode scanning.
           </p>
         </div>
       </div>
     </div>
 
-    <h2 id="rollout">ShelfWise Rollout: 6-Month Free Testing Phase</h2>
+    <h2 id="rollout">ShelfWise Beta Testing (Dec 30, 2026 – Jun 30, 2027)</h2>
     <div class="timeline">
       <div class="step">
         <div class="num">1</div>
         <div>
-          <strong>Live &amp; Verified</strong><br />
-          <span style="color:var(--muted);font-size:0.94rem">ShelfWise is live on GitHub Pages with Google Sign-In and Firestore cloud sync verified across sessions.</span>
+          <strong>Live &amp; Ready Across Devices</strong><br />
+          <span style="color:var(--muted);font-size:0.94rem">ShelfWise is live on GitHub Pages with email/password authentication, Firestore cloud sync, local fallback mode, and JSON/CSV export tools.</span>
         </div>
       </div>
       <div class="step">
         <div class="num">2</div>
         <div>
-          <strong>Free 6-Month Pilot for Libraries &amp; Small Businesses</strong><br />
-          <span style="color:var(--muted);font-size:0.94rem">Open to local libraries, school reading centers, and small businesses in Bacoor and nearby areas for 6 months at no cost—with optional area-specific exclusivity limited strictly to the 6-month testing window (no industry-wide exclusivity).</span>
+          <strong>Free 6-Month Beta Window (Dec 30, 2026 – Jun 30, 2027)</strong><br />
+          <span style="color:var(--muted);font-size:0.94rem">Open to libraries and small businesses in Bacoor and nearby areas free of charge during beta testing—with optional area-specific exclusivity limited strictly to the 6-month testing window (no industry-wide exclusivity).</span>
         </div>
       </div>
       <div class="step">
         <div class="num">3</div>
         <div>
-          <strong>Post-Pilot Google Form &amp; Future Contracts</strong><br />
-          <span style="color:var(--muted);font-size:0.94rem">Testers share feedback and feature suggestions via a Google Form after the 6-month test, followed by discussions on formal usage contracts once the app is further polished.</span>
+          <strong>Tester Feedback &amp; Future Contracts</strong><br />
+          <span style="color:var(--muted);font-size:0.94rem">Beta testers share feedback on what works, what feels confusing, and what features are missing via email or Google Form, followed by discussions on formal usage contracts once the system is further polished.</span>
         </div>
       </div>
     </div>
@@ -359,7 +330,7 @@
     <div class="card">
       <div>
         <p style="margin-top:0">
-          Based in <strong>Bacoor, Cavite</strong>—want to test <strong>ShelfWise</strong> free for 6 months, or reach out about any of my projects?
+          Based in <strong>Bacoor, Cavite</strong>—want to join the <strong>ShelfWise</strong> beta test (Dec 30, 2026 – Jun 30, 2027), share feedback, or reach out about any of my projects?
         </p>
         <div class="btns">
           <a class="btn" href="mailto:princemichaelconol@gmail.com?subject=ShelfWise%20%2F%20Portfolio%20Inquiry">Email: princemichaelconol@gmail.com</a>
